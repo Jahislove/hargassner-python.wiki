@@ -17,7 +17,7 @@ en option :
 
 `sudo apt-get install sqlite3`
 
-déposez le script dans un répertoire , modifiez les paramètres à l'intérieur , pensez a mettre le paramètre MODEBACKUP à FALSE si vous n'utilisez pas SQlite et c'est tout.  
+Puis déposez le script dans un répertoire , modifiez les paramètres à l'intérieur , pensez a mettre le paramètre MODEBACKUP à FALSE si vous n'utilisez pas SQlite et c'est tout.  
 l'option backup permet de stocker les données dans une base SQlite en local en cas d’indisponibilité de la base MySQL
  puis restore les mesures depuis SQlite vers MySQL dés que celle ci est de nouveau dispo.  
 
