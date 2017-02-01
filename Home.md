@@ -6,8 +6,8 @@ Le matériel nécessaire :
 
 pré-requis :   
 il faut créer une base avant de commencer. ceci se fait en exécutant les 2 requetes fournies:  
-`create_table_consommation.sql  `
-`create_table_data.sql  `
+`create_table_consommation.sql  `  
+`create_table_data.sql  `  
 pour executer  ces requete, le plus facile est de passer par PhpMyadmin ou sinon en ligne de commande sur la machine qui héberge MySQL (google est votre ami)
 ces 2 requetes vont créer 2 tables qui pourront etre rempli par le script.
 
